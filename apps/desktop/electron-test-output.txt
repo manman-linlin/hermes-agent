@@ -1,0 +1,2 @@
+TYPEOF: string
+VALUE: D:\tmp\RuyiHermesAgent\node_modules\electron\dist\electron.exe
